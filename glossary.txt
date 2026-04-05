@@ -1,0 +1,22 @@
+Console Application: A simple program that runs in a text-based window and
+interacts with the user through typed input and printed output.
+
+Namespace: A way to group related code so names don’t conflict,
+helping organize classes and other types into logical containers.
+
+Class: A blueprint for creating objects, defining what data they hold and
+what actions they can perform.
+
+Method: A block of code inside a class that performs an action or returns
+a value when called.
+
+Property: A class member that exposes data in a controlled way,
+usually with get and set accessors.
+
+Constructor: A special method that runs when an object is created,
+used to set initial values or prepare the object for use.
+
+.NET: A software framework created by Microsoft that provides a large
+collection of tools, libraries, and runtime features for building applications.
+It allows developers to write code in languages like C# and run it consistently
+across different platforms.
