@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ryann\\repo\\HelloCSharp\\HelloCSharp.csproj": {}
+    "C:\\Users\\ryann\\Repo\\HelloCSharp\\HelloCSharp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ryann\\repo\\HelloCSharp\\HelloCSharp.csproj": {
+    "C:\\Users\\ryann\\Repo\\HelloCSharp\\HelloCSharp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ryann\\repo\\HelloCSharp\\HelloCSharp.csproj",
+        "projectUniqueName": "C:\\Users\\ryann\\Repo\\HelloCSharp\\HelloCSharp.csproj",
         "projectName": "HelloCSharp",
-        "projectPath": "C:\\Users\\ryann\\repo\\HelloCSharp\\HelloCSharp.csproj",
+        "projectPath": "C:\\Users\\ryann\\Repo\\HelloCSharp\\HelloCSharp.csproj",
         "packagesPath": "C:\\Users\\ryann\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ryann\\repo\\HelloCSharp\\obj\\",
+        "outputPath": "C:\\Users\\ryann\\Repo\\HelloCSharp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\ryann\\AppData\\Roaming\\NuGet\\NuGet.Config"

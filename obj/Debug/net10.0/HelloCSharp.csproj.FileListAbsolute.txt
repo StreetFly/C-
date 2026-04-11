@@ -12,3 +12,4 @@ C:\Users\ryann\repo\HelloCSharp\obj\Debug\net10.0\refint\HelloCSharp.dll
 C:\Users\ryann\repo\HelloCSharp\obj\Debug\net10.0\HelloCSharp.pdb
 C:\Users\ryann\repo\HelloCSharp\obj\Debug\net10.0\HelloCSharp.genruntimeconfig.cache
 C:\Users\ryann\repo\HelloCSharp\obj\Debug\net10.0\ref\HelloCSharp.dll
+C:\Users\ryann\Repo\HelloCSharp\obj\Debug\net10.0\HelloCSharp.sourcelink.json
